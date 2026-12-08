@@ -548,7 +548,7 @@
       <div class="legal-card">
         <div class="legal-header">
           <h1 class="legal-title">Privacy Policy</h1>
-          <p class="legal-meta">Effective Date: December 2026 | Developer: <strong>Brijesh Ahervar (Ahervar Games / Indie Mobile Games)</strong></p>
+          <p class="legal-meta">Effective Date: December 2026 | Developer / Data Controller: <strong>Brijesh Ahervar (Ahervar Games / Indie Mobile Games)</strong> | COPPA, GDPR, CCPA &amp; DPDP Compliant</p>
         </div>
 
         <div class="highlight-box">
@@ -560,7 +560,7 @@
 
         <h2>1. Scope & Application</h2>
         <p>
-          This Privacy Policy governs the collection, use, and disclosure of information across mobile Android releases (package <code>com.ahervargames.wrongtap</code>) and web browser releases developed and published by <strong>Brijesh Ahervar (Ahervar Games / Indie Mobile Games)</strong> ("we", "us", or "our"), including <strong>Wrong Tap: Don't Pop</strong>.
+          This Privacy Policy governs the collection, use, and disclosure of information across mobile Android releases (package <code>com.ahervargames.wrongtap</code>) and supported web releases developed and published by <strong>Brijesh Ahervar (Ahervar Games / Indie Mobile Games)</strong> ("we", "us", or "our"), including <strong>Wrong Tap: Don't Pop</strong>.
         </p>
 
         <h2>2. Information We Do NOT Collect</h2>
@@ -574,65 +574,66 @@
           <li>Sell, share, or broker user personal profiles to third-party data brokers or marketing aggregators.</li>
         </ul>
 
-        <h2>3. Local Storage & Client-Side Progression Data</h2>
+        <h2>3. Local Device Storage & Gameplay Data</h2>
         <p>
-          To deliver seamless offline and in-browser gameplay without forcing account sign-ins, our games store gameplay state locally on your device (utilizing Unity PlayerPrefs on mobile and LocalStorage/IndexedDB in WebGL browsers):
+          To deliver seamless offline gameplay without forcing account sign-ins, our games store gameplay state locally on your device using checksum-protected storage (Unity <code>PlayerPrefs</code> / app sandbox on mobile, and <code>IndexedDB</code> / local storage on web):
         </p>
         <ul>
           <li><strong>Gameplay Progression:</strong> Unlocked level milestones, 3-star stage ratings, high score records, earned virtual coins/gems, and achievement progress.</li>
-          <li><strong>Audio & Interface Settings:</strong> Sound effect volume, background music toggle, screen orientation preferences, and selected language.</li>
+          <li><strong>Audio & Interface Settings:</strong> Sound effect volume, background music toggle, haptics settings, and selected language.</li>
         </ul>
         <p>
-          <strong>Player Control:</strong> This progression data remains stored solely within your local device or browser sandbox. You can reset or permanently delete all local game data at any time by clearing your browser cache/storage or uninstalling the mobile application.
+          <strong>Player Control:</strong> This progression data remains stored solely on your local device. You can reset or permanently delete all local game data at any time via <strong>Settings &rarr; Factory Reset</strong>, by clearing app/browser storage, or by uninstalling the application.
         </p>
 
         <h2>4. Third-Party Advertising & Platform SDKs</h2>
         <p>
-          To keep <em>Wrong Tap: Don't Pop</em> 100% free to play with zero real-money in-app purchases, our releases may show optional Rewarded Video Ads and paced Interstitial Ads via platform advertising partners:
+          To keep <em>Wrong Tap: Don't Pop</em> 100% free to play with zero real-money in-app purchases, our releases may show optional Rewarded Video Ads (only when you choose to watch them) and paced Interstitial Ads between rounds via certified platform advertising partners:
         </p>
         <ul>
           <li>
-            <strong>Google AdMob &amp; User Messaging Platform (Android Mobile):</strong> Mobile ad-supported releases use the <strong>Google Mobile Ads SDK</strong> and <strong>Google UMP</strong>. Google and its ad partners may process your <strong>Android Advertising ID (AD_ID / Android AdServices)</strong>, IP-derived approximate location, app interaction events, and crash/ad diagnostics for personalized or non-personalized ads (based on your consent), analytics, and fraud prevention. Review <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use our services</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.
+            <strong>Google AdMob &amp; User Messaging Platform (Android Mobile):</strong> Ad-supported mobile releases use the <strong>Google Mobile Ads SDK (AdMob)</strong> and <strong>Google UMP</strong>. Google and its certified ad partners may process your <strong>Android Advertising ID (<code>AD_ID</code> / Android AdServices)</strong>, IP-derived approximate location, app interaction events, and crash/ad diagnostics for personalized or non-personalized ads (based on your consent), frequency capping, analytics, and fraud prevention. Review <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use our services</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.
           </li>
           <li>
-            <strong>Managing Your Ad Choices:</strong> On Android, players in covered regions (EEA, UK, and applicable US states) can update or withdraw consent anytime via <strong>Settings &rarr; Ad Consent</strong> inside the Game or in Android system settings (<em>Reset/Delete Advertising ID</em>).
+            <strong>Managing Your Ad Choices:</strong> On Android, players in covered regions (EEA, UK, Switzerland, and applicable US states) are shown Google's consent dialog and can update or withdraw consent anytime via <strong>Settings &rarr; Ad Consent</strong> inside the Game or in Android System Settings (<em>Privacy / Google &rarr; Ads</em>).
           </li>
           <li>
-            <strong>Supported Web Portals &amp; Ad-Free Releases:</strong> Where distributed on supported web portals, platform SDKs manage ad playback and frequency capping under that portal's own privacy policy. On ad-free builds, no third-party ad SDKs are loaded.
+            <strong>Ad-Free &amp; Supported Web Releases:</strong> Where distributed on supported web portals, platform SDKs manage ad playback and frequency capping under that portal's own privacy policy. On ad-free builds, no third-party ad SDKs are loaded.
           </li>
         </ul>
 
-        <h2>5. Children's Online Privacy (COPPA & Age Rating)</h2>
+        <h2>5. Children's Privacy</h2>
         <p>
-          <em>Wrong Tap: Don't Pop</em> is a general-audience arcade game intended for players aged <strong>13 and older</strong>. We comply with the <strong>Children's Online Privacy Protection Act (COPPA)</strong> and do not knowingly solicit or collect personal information from children under 13 years of age (or under 16 in the EEA). If you believe a child has provided us with personal information, contact us at <a href="mailto:ahervarbrijesh@gmail.com">ahervarbrijesh@gmail.com</a> so we can promptly assist.
+          <em>Wrong Tap: Don't Pop</em> is a general-audience arcade game intended for players aged <strong>13 and older</strong> (or the minimum digital consent age in the EEA/UK). We comply with the <strong>Children's Online Privacy Protection Act (COPPA)</strong> and global child-protection laws, and do not knowingly solicit or collect personal information from children. If you believe a child has provided us with personal information, contact us at <a href="mailto:ahervarbrijesh@gmail.com">ahervarbrijesh@gmail.com</a> so we can promptly assist.
         </p>
 
-        <h2>6. Global Player Rights (GDPR, UK GDPR & CCPA/CPRA)</h2>
+        <h2>6. International &amp; Regional Player Rights</h2>
         <p>
           Depending on your location, you hold specific rights regarding data protection:
         </p>
         <ul>
-          <li><strong>EEA & UK Players (GDPR):</strong> You may access, erase, restrict, or withdraw consent for processing. Uninstall the app, clear browser site data, or use <strong>Factory Reset</strong> in Settings to erase local progress, and use <strong>Settings &rarr; Ad Consent</strong> to adjust ad consent.</li>
-          <li><strong>California & US State Residents (CCPA / CPRA):</strong> The developer does not directly sell personal information. Third-party ad partners (such as Google AdMob) may process Advertising IDs and ad events subject to your consent choices via the in-game privacy dialog or device Ads opt-out controls.</li>
-          <li><strong>Non-Discrimination:</strong> Choosing non-personalized ads or opting out will never restrict core gameplay access.</li>
+          <li><strong>EEA & UK Players (GDPR / UK GDPR):</strong> You may access, erase, restrict, or withdraw consent for processing. Uninstall the app, clear site data, or use <strong>Factory Reset</strong> in Settings to erase local progress, and use <strong>Settings &rarr; Ad Consent</strong> to adjust ad consent anytime.</li>
+          <li><strong>California & US State Residents (CCPA / CPRA):</strong> The developer does not sell personal information. Third-party ad partners (such as Google AdMob) process Advertising IDs and ad events strictly subject to your consent choices via the in-game privacy dialog or device Ads opt-out controls.</li>
+          <li><strong>India (DPDP Act):</strong> Players may request grievance redressal or data processing inquiries directly using the contact email below.</li>
+          <li><strong>Non-Discrimination:</strong> Choosing non-personalized ads or opting out will never block core gameplay access.</li>
         </ul>
 
-        <h2>7. Data Security & Storage Integrity</h2>
+        <h2>7. Data Security & Data Retention</h2>
         <p>
-          We employ industry-standard security safeguards. Web communications to our portal and third-party APIs are encrypted via Transport Layer Security (TLS/HTTPS). Offline local persistence files utilize checksum verification and encrypted storage to protect against corruption and unauthorized tampering.
+          We employ industry-standard security safeguards. Network communications to third-party SDKs and our portal are encrypted via Transport Layer Security (TLS/HTTPS). Local save profiles use checksum verification and obfuscation against casual tampering, remaining stored on your device until cleared by you. Ad partner data retention is governed by Google's Privacy Policy.
         </p>
 
         <h2>8. Changes to This Privacy Policy</h2>
         <p>
-          We may periodically update this Privacy Policy to reflect game updates, new platform integrations, or evolving regulatory standards. Any modifications will be posted directly to this page with an updated "Effective Date." We encourage players to review this policy occasionally.
+          We may periodically update this Privacy Policy to reflect game updates, new platform integrations, or evolving regulatory standards. Any modifications take effect upon publication with an updated "Effective Date." We encourage players to review this policy occasionally.
         </p>
 
-        <h2>9. Contact the Developer</h2>
+        <h2>9. Privacy Support & Grievance Contact</h2>
         <p>
-          If you have questions, feedback, or data requests regarding this Privacy Policy or our games, you can contact the independent developer directly:
+          If you have questions, data requests, or privacy grievances regarding <em>Wrong Tap: Don't Pop</em>, contact the developer / data controller directly:
         </p>
         <p>
-          <strong>Developer:</strong> Brijesh Ahervar (Indie Mobile Games)<br>
+          <strong>Developer:</strong> Brijesh Ahervar (Ahervar Games / Indie Mobile Games)<br>
           <strong>Official Contact Email:</strong> <a href="mailto:ahervarbrijesh@gmail.com">ahervarbrijesh@gmail.com</a><br>
           <strong>GitHub Profile:</strong> <a href="https://github.com/BrijeshAhervar" target="_blank" rel="noopener">github.com/BrijeshAhervar</a><br>
           <strong>Official Portal:</strong> <a href="https://brijeshahervar.github.io/Indie-Mobile-Games/">https://brijeshahervar.github.io/Indie-Mobile-Games/</a>
@@ -645,17 +646,17 @@
       <div class="legal-card">
         <div class="legal-header">
           <h1 class="legal-title">Terms of Service</h1>
-          <p class="legal-meta">Last Updated: December 2026 | Ahervar Games / Indie Mobile Games</p>
+          <p class="legal-meta">Effective Date: December 2026 | Version 1.1 | Brijesh Ahervar (Ahervar Games / Indie Mobile Games)</p>
         </div>
 
-        <h2>1. Acceptance of Terms</h2>
+        <h2>1. Acceptance of Terms & Eligibility</h2>
         <p>
-          By downloading, accessing, installing, browsing, or playing <strong>Wrong Tap: Don't Pop</strong> or any interactive entertainment titles published by <strong>Brijesh Ahervar (Ahervar Games / Indie Mobile Games)</strong> ("we", "us", or "our"), you confirm that you have read, understood, and agree to be bound by these Terms of Service. If you do not agree to these terms, please discontinue access and uninstall the game.
+          By downloading, accessing, installing, or playing <strong>Wrong Tap: Don't Pop</strong> (<code>com.ahervargames.wrongtap</code>) or interactive entertainment titles published by <strong>Brijesh Ahervar (Ahervar Games / Indie Mobile Games)</strong> ("we", "us", or "our"), you confirm that you have read, understood, and agree to be bound by these Terms of Service. The Game is intended for general audiences aged <strong>13 and older</strong> (or the minimum digital consent age in your jurisdiction, with parental supervision where required). If you do not agree to these terms, please discontinue access and uninstall the Game.
         </p>
 
         <h2>2. Limited End-User License</h2>
         <p>
-          Subject to your ongoing compliance with these Terms, Ahervar Games / Indie Mobile Games grants you a personal, non-exclusive, non-transferable, non-sublicensable, revocable limited license to download, access, and play the Game for your personal, non-commercial entertainment on supported devices and web browsers.
+          Subject to your ongoing compliance with these Terms, Ahervar Games / Indie Mobile Games grants you a personal, non-exclusive, non-transferable, non-sublicensable, revocable limited license to download, access, and play the Game for your personal, non-commercial entertainment on supported devices.
         </p>
 
         <h2>3. Intellectual Property & Third-Party Licenses</h2>
@@ -687,32 +688,32 @@
           <li>Virtual progression data stored locally on your device may be subject to loss if you uninstall the app or clear browser storage data.</li>
         </ul>
 
-        <h2>6. Third-Party Platforms & External Links</h2>
+        <h2>6. Authorized App Stores & Third-Party Services</h2>
         <p>
-          The Game may be distributed through supported mobile app stores and web platforms (including <strong>Google Play</strong>, <strong>Samsung Galaxy Store</strong>, and <strong>TapTap</strong>). Your access through these platforms is also subject to their respective terms of service and community standards. We are not responsible for the content, privacy practices, or uptime of third-party stores or external links.
+          The Game may be distributed through authorized mobile app stores and platforms (including <strong>Google Play</strong>, <strong>Samsung Galaxy Store</strong>, and <strong>TapTap</strong>). Your access through these platforms is also subject to their respective terms of service and policies. We are not responsible for the content, privacy practices, or uptime of third-party stores or external links.
         </p>
 
         <h2>7. Disclaimer of Warranties</h2>
         <p>
-          THE GAME AND ALL ASSOCIATED SERVICES ARE PROVIDED ON AN <strong>"AS IS"</strong> AND <strong>"AS AVAILABLE"</strong> BASIS WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED. TO THE FULLEST EXTENT PERMISSIBLE UNDER APPLICABLE LAW, INDIE MOBILE GAMES DISCLAIMS ALL WARRANTIES, INCLUDING IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+          THE GAME AND ALL ASSOCIATED SERVICES ARE PROVIDED ON AN <strong>"AS IS"</strong> AND <strong>"AS AVAILABLE"</strong> BASIS WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED. TO THE FULLEST EXTENT PERMISSIBLE UNDER APPLICABLE LAW, BRIJESH AHERVAR AND AHERVAR GAMES / INDIE MOBILE GAMES DISCLAIM ALL WARRANTIES, INCLUDING IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
         </p>
         <p>
-          While we test for performance and stability, we do not warrant that the Game will be entirely error-free, that defects will be corrected instantaneously, or that gameplay will run without interruption on all hardware or browser configurations.
+          While we test for performance and stability, we do not warrant that the Game will be entirely error-free or run without interruption across all hardware or operating system configurations.
         </p>
 
         <h2>8. Limitation of Liability</h2>
         <p>
-          TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL BRIJESH AHERVAR OR INDIE MOBILE GAMES BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES (INCLUDING LOSS OF DATA, DEVICE DAMAGE, OR GAMEPLAY INTERRUPTIONS) ARISING OUT OF OR IN CONNECTION WITH YOUR USE OR INABILITY TO USE THE GAME, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+          TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL BRIJESH AHERVAR OR AHERVAR GAMES / INDIE MOBILE GAMES BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES (INCLUDING LOSS OF LOCAL DATA, DEVICE INTERRUPTIONS, OR GAMEPLAY LOSS) ARISING OUT OF OR IN CONNECTION WITH YOUR USE OR INABILITY TO USE THE GAME, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
         </p>
 
-        <h2>9. Termination</h2>
+        <h2>9. Updates & Termination</h2>
         <p>
-          These Terms of Service remain effective until terminated. We reserve the right to suspend, terminate, or restrict your license and access to the Game at our sole discretion, without prior notice, if you breach any provision of these Terms or engage in prohibited conduct.
+          We may update gameplay features, advertising configurations, or these Terms from time to time. These Terms of Service remain effective until terminated. We reserve the right to suspend, terminate, or restrict your license and access to the Game where permitted, without prior notice, if you breach any provision of these Terms or engage in prohibited conduct.
         </p>
 
         <h2>10. Governing Law & Dispute Resolution</h2>
         <p>
-          These Terms shall be governed by and construed in accordance with the laws of India, without regard to its conflict of law principles. Any dispute arising under or in connection with these Terms shall first be attempted to be resolved amicably through direct communication with the developer.
+          These Terms shall be governed by and construed in accordance with the laws of India, without regard to conflict-of-law principles, subject to mandatory consumer protections under the laws of your jurisdiction. Any dispute arising under or in connection with these Terms shall first be attempted to be resolved amicably through direct communication with the developer.
         </p>
 
         <h2>11. Contact Information</h2>
@@ -720,8 +721,7 @@
           For any questions, concerns, or legal notices regarding these Terms of Service, please contact:
         </p>
         <p>
-          <strong>Indie Mobile Games</strong><br>
-          <strong>Attn:</strong> Brijesh Ahervar<br>
+          <strong>Developer:</strong> Brijesh Ahervar (Ahervar Games / Indie Mobile Games)<br>
           <strong>Official Contact Email:</strong> <a href="mailto:ahervarbrijesh@gmail.com">ahervarbrijesh@gmail.com</a><br>
           <strong>Official Portal:</strong> <a href="https://brijeshahervar.github.io/Indie-Mobile-Games/">https://brijeshahervar.github.io/Indie-Mobile-Games/</a>
         </p>

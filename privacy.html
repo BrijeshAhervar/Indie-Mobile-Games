@@ -312,20 +312,20 @@
 
       <h2>1. Overview and Scope</h2>
       <p>
-        This Privacy Policy describes the data practices for <strong>Wrong Tap: Don't Pop</strong> ("the Game", Android package <code>com.ahervargames.wrongtap</code>), developed and published by <strong>Brijesh Ahervar (Ahervar Games / Indie Mobile Games)</strong>. It applies across Android mobile stores (Google Play, Samsung Galaxy Store, TapTap) and web browser portals.
+        This Privacy Policy explains how information is collected, processed, and safeguarded when you play <strong>Wrong Tap: Don't Pop</strong> ("the Game", Android package <code>com.ahervargames.wrongtap</code>), developed and published by <strong>Brijesh Ahervar (Ahervar Games / Indie Mobile Games)</strong> ("we", "us", or "our"). It applies to Android releases distributed through Google Play, Samsung Galaxy Store, and TapTap, as well as supported web releases.
       </p>
 
       <h2>2. Information We Do NOT Collect</h2>
-      <p>We do not operate personal player tracking servers. The Game:</p>
+      <p>We uphold strict data minimization standards and do not operate personal user-tracking servers. The Game:</p>
       <ul>
-        <li>Does <strong>NOT</strong> require user registration, email addresses, passwords, or telephone numbers.</li>
-        <li>Does <strong>NOT</strong> access your device camera, microphone, photo albums, contacts, or stored personal files.</li>
-        <li>Does <strong>NOT</strong> record precise geographic GPS coordinates or offer real-money in-app purchases.</li>
+        <li>Does <strong>NOT</strong> require user registration, passwords, real names, email addresses, or telephone numbers.</li>
+        <li>Does <strong>NOT</strong> access your device camera, microphone, photo libraries, contacts, or stored personal files.</li>
+        <li>Does <strong>NOT</strong> track precise geographic GPS coordinates or offer real-money in-app purchases.</li>
       </ul>
 
-      <h2>3. Local Storage and Client-Side Persistence</h2>
+      <h2>3. Local Device Storage &amp; Gameplay Data</h2>
       <p>
-        To preserve your progress seamlessly across game sessions without requiring a server login, the Game stores operational gameplay data locally in your browser's client storage (<code>localStorage</code> / IndexedDB / Unity PlayerPrefs):
+        To preserve your progress seamlessly without requiring server logins, the Game saves operational data strictly on your device using checksum-protected local storage (Unity <code>PlayerPrefs</code> / app storage, or <code>IndexedDB</code> on web):
       </p>
       <div class="table-wrap">
         <table>
@@ -339,86 +339,88 @@
           <tbody>
             <tr>
               <td><strong>Progression</strong></td>
-              <td>Unlocked levels, 3-star stage milestones, and high scores.</td>
-              <td>Client LocalStorage (Encrypted)</td>
+              <td>Unlocked levels, 3-star stage milestones, high scores, and achievements.</td>
+              <td>Local Device Storage (Protected)</td>
             </tr>
             <tr>
-              <td><strong>Economy</strong></td>
-              <td>Virtual coins and gems earned during gameplay.</td>
-              <td>Client LocalStorage (Encrypted)</td>
+              <td><strong>Virtual Economy</strong></td>
+              <td>Virtual coins, gems, Piggy Bank balances, and shop unlocks.</td>
+              <td>Local Device Storage (Protected)</td>
             </tr>
             <tr>
               <td><strong>Preferences</strong></td>
-              <td>BGM and SFX volume sliders, screen orientation, and language choices.</td>
-              <td>Client LocalStorage</td>
+              <td>Audio volume sliders, haptics settings, and language selections.</td>
+              <td>Local Device Storage</td>
             </tr>
           </tbody>
         </table>
       </div>
       <p>
-        <strong>Your Control:</strong> Because this information is stored exclusively on your device, you can completely erase your local progress at any time by clearing your browser cache and site data.
+        <strong>Your Control:</strong> Save data stays exclusively on your device and is never uploaded to external developer tracking servers. You can permanently erase all local game data at any time via <strong>Settings &rarr; Factory Reset</strong> inside the Game, by clearing app storage in Android Settings, or by uninstalling the Game.
       </p>
 
-      <h2>4. Third-Party Advertising &amp; Platform SDKs</h2>
+      <h2>4. Third-Party Advertising &amp; Consent Disclosures (AdMob &amp; UMP)</h2>
       <p>
-        To keep <em>Wrong Tap: Don't Pop</em> 100% free to play without real-money in-app purchases, the Game integrates platform advertising partners depending on where you play:
+        To keep <em>Wrong Tap: Don't Pop</em> 100% free to play without real-money in-app purchases, the Game integrates certified platform advertising SDKs:
       </p>
       <ul>
         <li>
-          <strong>Google AdMob &amp; User Messaging Platform (Android Mobile):</strong> Mobile ad-supported releases use the <strong>Google Mobile Ads SDK (AdMob)</strong> and <strong>Google UMP</strong> to serve optional Rewarded Video Ads and paced Interstitial Ads. Google AdMob and its partners may automatically process your <strong>Android Advertising ID (AD_ID / Android AdServices)</strong>, IP-derived approximate location, app interactions, and crash/ad diagnostics for personalized or non-personalized advertising (depending on your region and consent), frequency capping, analytics, and fraud prevention. Review <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use our services</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.
+          <strong>Google AdMob &amp; User Messaging Platform (Android Mobile):</strong> Ad-supported Android releases use the <strong>Google Mobile Ads SDK (AdMob)</strong> and <strong>Google UMP</strong> to serve optional Rewarded Video Ads (shown only when you choose to watch them) and paced Interstitial Ads between rounds. Google and its certified partners may automatically process your <strong>Android Advertising ID (<code>AD_ID</code> / Android AdServices)</strong>, IP-derived approximate location, device and app diagnostics, and ad interaction metrics for personalized or non-personalized advertising (depending on your region and consent), frequency capping, analytics, and fraud prevention. Review <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use our services</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.
         </li>
         <li>
-          <strong>Managing Your Ad Choices:</strong> Players in covered regions (such as EEA, UK, and applicable US states) can update or withdraw ad consent anytime via <strong>Settings &rarr; Ad Consent</strong> inside the Game or through Android system Ads settings (<em>Reset/Delete Advertising ID</em>).
+          <strong>Managing Your Ad Choices:</strong> Players in covered regions (including the EEA, UK, Switzerland, and applicable US states) are presented with Google's consent prompt and may review, update, or withdraw ad consent anytime via <strong>Ad Consent</strong> inside <strong>Settings</strong> or via Android System Settings (<em>Privacy / Google &rarr; Ads</em>).
         </li>
         <li>
-          <strong>Supported Web Portals &amp; Ad-Free Releases:</strong> Where distributed on supported web gaming portals, platform SDKs manage ad delivery and frequency capping under that portal's privacy policy. On ad-free builds, no advertising SDKs are active.
+          <strong>Ad-Free &amp; Supported Web Releases:</strong> Where hosted on supported web portals, platform SDKs manage ad delivery under that portal's own privacy policy. On ad-free builds, no third-party advertising SDKs are active.
         </li>
       </ul>
 
       <h2>5. Ad Formats &amp; Player Control</h2>
       <ul>
-        <li><strong>Midgame Interstitials:</strong> Displayed at paced intervals between rounds/levels so they do not interrupt active play.</li>
+        <li><strong>Paced Interstitials:</strong> Displayed strictly at natural transitions between rounds so they never interrupt active gameplay.</li>
         <li><strong>Rewarded Video Ads:</strong> Completely optional and triggered <em>only</em> when you explicitly choose to watch an ad for an in-game perk (such as an extra revive heart, Piggy Bank unlock, or bonus coins).</li>
       </ul>
 
-      <h2>6. Children's Privacy (COPPA &amp; Age Rating)</h2>
+      <h2>6. Children's Privacy</h2>
       <p>
-        <em>Wrong Tap: Don't Pop</em> is a general-audience arcade game intended for players aged <strong>13 and older</strong>. We comply with the <strong>Children's Online Privacy Protection Act (COPPA)</strong> and international child safety standards, and do not knowingly solicit or collect personally identifiable information from children under 13 years of age (or under 16 in the EEA).
+        <em>Wrong Tap: Don't Pop</em> is a general-audience arcade game intended for players aged <strong>13 and older</strong> (or the minimum digital consent age in the EEA/UK). We comply with the <strong>Children's Online Privacy Protection Act (COPPA)</strong> and global child safety standards, and do not knowingly solicit or collect personal information from children.
       </p>
 
-      <h2>7. Global Player Rights (GDPR &amp; CCPA/CPRA)</h2>
-      <p>Depending on your geographic location, you possess distinct legal rights regarding data protection:</p>
+      <h2>7. International &amp; Regional Privacy Rights</h2>
+      <p>Depending on your location, you possess specific legal rights regarding data protection:</p>
       <ul>
-        <li><strong>GDPR / UK GDPR:</strong> You have the right to access, erase, restrict, or withdraw consent for processing. Uninstall the app, clear browser storage, or use <strong>Factory Reset</strong> in Settings to erase local saves, and use <strong>Settings &rarr; Ad Consent</strong> to change ad consent anytime.</li>
-        <li><strong>CCPA / CPRA (California &amp; US States):</strong> The developer does not directly sell personal information. Third-party ad networks (such as Google AdMob) may process Advertising IDs and ad interaction data subject to your consent choices via the in-game privacy dialog or device Ads settings.</li>
+        <li><strong>EEA &amp; UK (GDPR / UK GDPR):</strong> You have rights to access, erase, restrict, or withdraw consent for processing. Use <strong>Settings &rarr; Factory Reset</strong> or uninstall to remove local saves, and use <strong>Settings &rarr; Ad Consent</strong> to update advertising consent anytime.</li>
+        <li><strong>California &amp; US States (CCPA / CPRA):</strong> The developer does not sell your personal information. Third-party ad partners such as Google AdMob process Advertising IDs and ad interactions strictly subject to your consent choices and device-level opt-out controls.</li>
+        <li><strong>India (DPDP Act):</strong> Players may submit data privacy inquiries or grievance redressal requests directly to our support email below.</li>
+        <li><strong>Non-Discrimination:</strong> Declining personalized ads or resetting your Advertising ID will never block core gameplay access.</li>
       </ul>
 
       <h2>8. Virtual Currencies and In-Game Items</h2>
       <p>
-        Virtual items (coins, gems, boosters, extra lives) earned in <em>Wrong Tap</em> exist solely as digital entertainment assets. They possess no real-world monetary value, cannot be redeemed for fiat currency, and are non-transferable outside the game environment.
+        Virtual items (coins, gems, stars, and power-ups) earned in <em>Wrong Tap: Don't Pop</em> are licensed purely as digital entertainment tokens. They carry zero real-world monetary value, cannot be sold or exchanged for cash, and are non-transferable outside the Game.
       </p>
 
       <h2>9. Security and Data Retention</h2>
       <p>
-        We employ industry-standard local encryption methods for client progression files. Because we do not operate remote databases containing personal player accounts, your data remains in your control on your own hardware for as long as you choose to retain your browser storage.
+        Local save profiles are protected with checksum verification and obfuscation against tampering, and remain stored on your hardware until deleted by you. Network requests by third-party advertising SDKs use TLS encryption, and Google's data retention is governed by Google's Privacy Policy.
       </p>
 
-      <h2>10. Policy Updates and Contact Information</h2>
+      <h2>10. Policy Updates and Grievance / Contact Information</h2>
       <p>
-        We may update this Privacy Policy from time to time to reflect evolving platform standards or regulatory enhancements. Any changes will be published directly on this page with an updated "Effective Date".
+        We may update this Privacy Policy periodically to reflect game updates, SDK changes, or evolving legal requirements. Revisions take effect upon publication with an updated "Effective Date" above.
       </p>
       <p>
-        If you have questions, feedback, or data privacy inquiries regarding <em>Wrong Tap</em>, please contact the developer directly:
+        If you have privacy questions, data requests, or grievances regarding <em>Wrong Tap: Don't Pop</em>, please contact the developer / data controller directly:
       </p>
       <ul>
-        <li><strong>Developer:</strong> Brijesh Ahervar (Indie Mobile Games)</li>
+        <li><strong>Developer:</strong> Brijesh Ahervar (Ahervar Games / Indie Mobile Games)</li>
         <li><strong>Contact Email:</strong> <a href="mailto:ahervarbrijesh@gmail.com">ahervarbrijesh@gmail.com</a></li>
         <li><strong>GitHub Profile:</strong> <a href="https://github.com/BrijeshAhervar" target="_blank" rel="noopener">github.com/BrijeshAhervar</a></li>
         <li><strong>Developer Showcase:</strong> <a href="https://brijeshahervar.github.io/Indie-Mobile-Games/">brijeshahervar.github.io/Indie-Mobile-Games</a></li>
       </ul>
 
       <footer class="policy-footer">
-        <p>&copy; 2026 <strong>Indie Mobile Games</strong>. All rights reserved. Built with passion by <strong>Brijesh Ahervar</strong>.</p>
+        <p>&copy; 2026 <strong>Ahervar Games / Indie Mobile Games</strong> (Brijesh Ahervar). All rights reserved.</p>
       </footer>
     </article>
   </div>
